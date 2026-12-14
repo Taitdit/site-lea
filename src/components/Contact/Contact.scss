@@ -90,14 +90,30 @@
     &__value {
         @include font;
 
+        display: flex;
+        align-items: center;
+        gap: $spacing-small;
+
         font-size: clamp(1.4rem, 6vw, 2.5rem);
         line-height: 1.2;
 
         transition: color $transition;
+        svg {
+             transition: stroke $transition;
+        }
+    }
+
+    &__icon {
+        width: 3em;
+        height: 3em;
+        flex-shrink: 0;
     }
 
     &__link:hover &__value {
         color: $primary;
+        svg {
+            stroke: $primary;
+        }
     }
 
     @include tablette {

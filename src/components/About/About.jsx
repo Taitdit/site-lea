@@ -27,6 +27,7 @@ const About = () => {
                         />
                     </div>
                     <div className="about__container">
+                        <p className="about__first"> L’atelier réalise du mobilier sur mesure, en collaboration avec des designers, des architectes et des décorateurs, principalement en métal et matières minérales. </p>
                         <p><em>&laquo; Une strate se forme lentement. Couche après couche, jusqu'à faire matière. &raquo;</em></p>
                         <h3>D'abord le métal.</h3>
                         <p>Une entrée dans l'atelier d'Erwan Boulloud sans savoir tenir une disqueuse, avec pour seul bagage l'envie d'apprendre. Le laiton, l'inox, l'acier, le geste précis, la finition : tout s'apprend là, à la main. Huit années, dont deux à la tête de l'atelier.</p>

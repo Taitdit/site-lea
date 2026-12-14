@@ -1,0 +1,22 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixin" as *;
+
+.section__intro {
+    background-color: $primary;
+    h2, p, b {
+        color: $color-background;
+    }
+    .section__container {
+        margin: $spacing-medium auto; 
+        h2 {
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        p,b {
+            font-size: 1.2rem;
+        }
+        b {
+            font-weight: bold;
+        }
+    }
+}

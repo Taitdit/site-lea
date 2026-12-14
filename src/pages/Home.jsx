@@ -5,6 +5,7 @@ import Hero from "../components/Hero/Hero";
 import Gallery from "../components/Gallery/Gallery";
 import About from "../components/About/About";
 import Contact from "../components/Contact/Contact";
+import Intro from "../components/Intro/Intro"
 import { Helmet } from "react-helmet-async";
 
 const Home = () => {
@@ -80,7 +81,8 @@ useEffect(() => {
                 content="https://strates-atelier.com/img/og-strates.webp"
             />
         </Helmet>
-            <Hero />            
+            <Hero />
+            <Intro />      
             <Gallery />
             <About />
             <Contact />

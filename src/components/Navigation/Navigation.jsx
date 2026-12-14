@@ -140,7 +140,7 @@ const Navigation = () => {
                         }
                         onClick={() => setOpenMenu(false)}
                     >
-                        <span>Mes réalisations</span>
+                        <span>Réalisations</span>
                     </ScrollLink>
                 ) : (
                     <Link
@@ -148,7 +148,7 @@ const Navigation = () => {
                         state={{ scrollTo: "realisations" }}
                         onClick={() => setOpenMenu(false)}
                     >
-                        <span>Mes réalisations</span>
+                        <span>Réalisations</span>
                     </Link>
                 )}
 

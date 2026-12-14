@@ -99,6 +99,35 @@
         }
     }
 
+    // RESEAUX SOCIAUX
+
+    &__nav &__social {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 44px;
+        height: 44px;
+
+        color: $color-text-light;
+
+        svg {
+            display: block;
+            width: 2rem;
+            height: 2rem;
+            stroke: $color-text-light;
+            transition: transform $transition;
+        }
+
+        &::after {
+            display: none;
+        }
+
+        &:hover svg {
+            transform: scale(1.15);
+        }
+    }
+
     // PARTIE BASSE
 
     &__bottom {

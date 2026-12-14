@@ -66,14 +66,50 @@ const Footer = () => {
                     </Link>
                 )}
 
-                    <nav
-                        className="footer__nav"
-                        aria-label="Navigation secondaire"
+                <nav
+                    className="footer__nav"
+                    aria-label="Navigation secondaire"
+                >
+                    {renderNavLink("realisations", "Réalisations")}
+                    {renderNavLink("a-propos", "À propos")}
+                    {renderNavLink("contact", "Contact")}
+
+                    <a
+                        href="https://www.instagram.com/strates_atelier/"
+                        className="footer__social"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Retrouvez STRATES Atelier sur Instagram (nouvel onglet)"
                     >
-                           {renderNavLink("realisations", "Mes réalisations")}
-                            {renderNavLink("a-propos", "À propos")}
-                            {renderNavLink("contact", "Contact")}
-                    </nav>
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="1.5"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            aria-hidden="true"
+                            focusable="false"
+                        >
+                            <rect
+                                x="2"
+                                y="2"
+                                width="20"
+                                height="20"
+                                rx="5"
+                            />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle
+                                cx="18"
+                                cy="6"
+                                r="1"
+                                fill="currentColor"
+                                stroke="none"
+                            />
+                        </svg>
+                    </a>
+                </nav>
                 </div>
 
                 <div className="footer__bottom">
